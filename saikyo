@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>学生向け副業サポート</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { margin: 0; font-family: sans-serif; line-height: 1.6; }
+    header { background: #000; color: #fff; padding: 60px 20px; text-align: center; }
+    h1 { font-size: 28px; }
+    section { padding: 40px 20px; }
+    .btn {
+      display: inline-block;
+      background: #06C755;
+      color: white;
+      padding: 15px 25px;
+      font-size: 18px;
+      margin-top: 20px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .box {
+      background: #f5f5f5;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>バイトで消耗してない？</h1>
+  <p>スマホ1つで収入を作る時代</p>
+  <a href="#contact" class="btn">今すぐ無料相談</a>
+</header>
+
+<section>
+  <h2>こんな悩みない？</h2>
+  <div class="box">
+    <p>・バイトばかりで時間がない</p>
+    <p>・将来が不安</p>
+    <p>・何から始めればいいかわからない</p>
+  </div>
+</section>
+
+<section>
+  <h2>その悩み、解決できます</h2>
+  <p>未経験からSNSを使って収益化する方法を教えます。</p>
+</section>
+
+<section>
+  <h2>サービス内容</h2>
+  <div class="box">
+    <p>・TikTok運用サポート</p>
+    <p>・収益化までのロードマップ</p>
+    <p>・1対1の個別相談</p>
+  </div>
+</section>
+
+<section>
+  <h2>実績</h2>
+  <div class="box">
+    <p>・3ヶ月で月収10万円達成者あり</p>
+    <p>・副業初心者から多数成功</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>無料相談はこちら</h2>
+  <p>LINE追加して「相談」と送るだけ</p>
+  <a href="https://line.me/" class="btn">LINEで相談する</a>
+</section>
+
+<footer>
+  <p>© 2026 副業サポート</p>
+</footer>
+
+</body>
+</html>
